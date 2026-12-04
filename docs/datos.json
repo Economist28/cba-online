@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-03 12:11",
- "fecha_ultima": "2026-12-03",
+ "actualizado": "2026-12-04 18:04",
+ "fecha_ultima": "2026-12-04",
  "fecha_base": "2026-10-07",
- "dias": 55,
- "precios_relevados": 84444,
- "precios_validos": 43008,
+ "dias": 56,
+ "precios_relevados": 85974,
+ "precios_validos": 43776,
  "indec": {
   "valor": 246362.93,
   "mes": "octubre 2026"
  },
  "hoy": {
-  "cba": 264213,
-  "familia": 816417,
-  "brecha": 7.2,
-  "var_acum": -1.26,
-  "var_diaria": -0.28
+  "cba": 263213,
+  "familia": 813328,
+  "brecha": 6.8,
+  "var_acum": -1.64,
+  "var_diaria": -0.38
  },
  "serie": [
   {
@@ -291,25 +291,30 @@
    "fecha": "2026-12-03",
    "indice": 98.74,
    "cba": 264213
+  },
+  {
+   "fecha": "2026-12-04",
+   "indice": 98.36,
+   "cba": 263213
   }
  ],
  "cadenas": [
   {
    "cadena": "Carrefour",
-   "cba": 265402,
-   "familia": 820092,
+   "cba": 265413,
+   "familia": 820125,
    "vs_indec": 7.7
   },
   {
    "cadena": "Día",
-   "cba": 280840,
-   "familia": 867794,
-   "vs_indec": 14.0
+   "cba": 280598,
+   "familia": 867048,
+   "vs_indec": 13.9
   },
   {
    "cadena": "Jumbo",
-   "cba": 298710,
-   "familia": 923014,
+   "cba": 298562,
+   "familia": 922558,
    "vs_indec": 21.2
   }
  ],
@@ -440,22 +445,22 @@
    "cara": "Jumbo",
    "barata": "Carrefour",
    "n": 56,
-   "dif_mediana": 16.6,
-   "p": 0.0004956893757395169
+   "dif_mediana": 16.4,
+   "p": 0.0005110095900176179
   },
   {
    "cara": "Día",
    "barata": "Carrefour",
    "n": 52,
-   "dif_mediana": 0.8,
-   "p": 0.9927338321971461
+   "dif_mediana": 0.6,
+   "p": 0.9782039068304994
   },
   {
    "cara": "Jumbo",
    "barata": "Día",
    "n": 52,
    "dif_mediana": 18.5,
-   "p": 6.389710347458506e-05
+   "p": 5.691307936162145e-05
   }
  ],
  "imputados_pct": 5.4,
